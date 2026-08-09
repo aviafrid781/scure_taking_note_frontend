@@ -1,0 +1,182 @@
+/* Deliberately minimal. The task says this is a backend exercise and that time
+   should not be spent on the frontend, so this is legibility only. */
+
+:root {
+  --border: #d8d8d8;
+  --muted: #666;
+  --bg-subtle: #f6f6f6;
+  --danger: #b3261e;
+  --accent: #1a4fd6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 15px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-block: 0.75rem;
+}
+
+.nav a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.nav a.active {
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.spacer {
+  flex: 1;
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-block: 1.25rem 0.25rem;
+}
+
+h2 {
+  font-size: 1.05rem;
+  margin-block: 1.5rem 0.5rem;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9em;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: var(--bg-subtle);
+  font-size: 0.8em;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: #fff;
+}
+
+textarea {
+  width: 100%;
+  min-height: 4.5rem;
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+  background: var(--bg-subtle);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.link {
+  border: none;
+  background: none;
+  color: var(--accent);
+  padding: 0;
+  text-decoration: underline;
+}
+
+button.danger {
+  color: var(--danger);
+}
+
+form.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 26rem;
+}
+
+form.row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.card header {
+  border: none;
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.error {
+  color: var(--danger);
+  border: 1px solid var(--danger);
+  border-radius: 4px;
+  padding: 0.5rem 0.7rem;
+  margin-block: 0.5rem;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  padding: 0.45rem 0.5rem;
+  vertical-align: top;
+}
+
+th {
+  background: var(--bg-subtle);
+}
+
+.pager {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-block: 0.75rem;
+}
+
+.note {
+  border-left: 3px solid var(--border);
+  padding-left: 0.75rem;
+  margin-block: 1rem;
+}
