@@ -130,7 +130,7 @@ export default function AdminNotesPage() {
               borderBottom: '1px solid #e5e7eb',
               backgroundColor: '#f9fafb',
               display: 'flex',
-              justify: 'space-between',
+              justifyContent: 'space-between',
               alignItems: 'center',
             }}
           >
