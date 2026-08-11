@@ -464,27 +464,19 @@ export default function LoginPage() {
           style={{
             marginTop: '1.25rem',
             paddingTop: '0.75rem',
-            borderTop: '1px dashed #e5e7eb',
+            borderTop: '1px dashed #03070f',
             fontSize: '0.7rem',
-            color: '#9ca3af',
+            color: '#020811',
             textAlign: 'center',
-            lineHeight: '1.4',
+            lineHeight: '1.25',
           }}
         >
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: '0.25rem',
-              marginBottom: '0.2rem',
-            }}
-          >
-            <ShieldCheck size={12} />
-            <strong>Demo credentials after seer run</strong>
-          </div>
+        <div>
+      <ShieldCheck size={18} />
+      <strong>Demo admin credentials</strong>
+       </div>
 
-          <code>admin@example.com / Admin@12345</code>
+      <code>admin@example.com / Admin@12345</code>
         </div>
       </main>
     </div>
