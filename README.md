@@ -1,154 +1,399 @@
 # Secure Notes Frontend
 
-Frontend application for the Secure Notes note-taking platform.
+A modern frontend application for the Secure Notes platform.
 
-Next.js · TypeScript · REST API · JWT Authentication
+Built with **Next.js, TypeScript, REST API integration, JWT authentication, and responsive UI components**.
+
+The application communicates with the Secure Notes backend API for authentication, users, notes, posts, and insights.
 
 ---
 
-## Quick start
+## 🚀 Live Application
 
-Clone the repository:
+**Frontend:**  
+https://deft-gumption-8a6dee.netlify.app/
+
+**Backend API:**  
+https://secure-notes-taking-backend.onrender.com/api/v1
+
+---
+
+## 🛠️ Tech Stack
+
+- Next.js
+- TypeScript
+- React
+- REST API
+- JWT Authentication
+- Responsive UI
+- Netlify Deployment
+
+---
+
+## 📋 Prerequisites
+
+Make sure the following are installed on your machine:
+
+- Node.js 20+
+- npm 10+
+
+Verify your versions:
+
+```bash
+node -v
+npm -v
+```
+
+---
+
+## ⚡ Quick Start
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/aviafrid781/scure_taking_note_frontend.git
 cd scure_taking_note_frontend
+```
 
-Install dependencies:
+### 2. Install dependencies
 
+```bash
 npm install
+```
 
-Create a .env.local file in the project root.
+### 3. Configure environment variables
 
-For the deployed Render backend:
+Create a `.env.local` file in the project root:
 
+```env
 NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
+```
 
-For local backend development:
+---
 
-NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
+## 💻 Local Development
 
-Start the development server:
+### Option 1 — Use the deployed Render backend
 
-npm run dev
+Create `.env.local`:
 
-The frontend will be available at:
-
-http://localhost:3000
-Environment configuration
-Production backend
-
-Use the following configuration when connecting the frontend to the deployed Render backend:
-
+```env
 NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
-Local backend
+```
 
-If the backend is running locally on port 4000:
+Then:
 
-NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
-
-Use only one NEXT_PUBLIC_API_URL value at a time.
-
-Local development
-
-To run the complete project locally:
-
-1. Start the backend
-
-The backend should be running on:
-
-http://localhost:4000
-
-The backend API base URL is:
-
-http://localhost:4000/api/v1
-2. Configure the frontend
-
-Create .env.local:
-
-NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
-3. Install frontend dependencies
-npm install
-4. Start the frontend
+```bash
 npm run dev
+```
 
 Open:
 
+```text
 http://localhost:3000
-Using the deployed backend
+```
 
-The frontend can also be run locally while using the production backend deployed on Render.
+### Option 2 — Use the local backend
 
-Set .env.local to:
+If the backend is running on port `4000`:
 
-NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
+```env
+NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
+```
 
-Then run:
+Then:
 
+```bash
 npm run dev
+```
 
-The frontend will run at:
+Frontend:
 
+```text
 http://localhost:3000
+```
 
-while communicating with the deployed backend.
+Backend API:
 
-Production deployment
+```text
+http://localhost:4000/api/v1
+```
 
-The frontend is deployed on Netlify.
+---
 
-Live application:
+## 🔐 Environment Configuration
+
+### Production Backend
+
+```env
+NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
+```
+
+### Local Backend
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
+```
+
+Only one `NEXT_PUBLIC_API_URL` value should be active in `.env.local` at a time.
+
+---
+
+## 📦 Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm install` | Install project dependencies |
+| `npm run dev` | Start the Next.js development server |
+| `npm run build` | Create the production build |
+| `npm start` | Start the production Next.js server |
+
+---
+
+## 🏗️ Production Build
+
+Build the application:
+
+```bash
+npm run build
+```
+
+Start the production server:
+
+```bash
+npm start
+```
+
+The application will be available at:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 🌐 Deployment
+
+The frontend is deployed on **Netlify**.
+
+### Production URL
+
+```text
+https://deft-gumption-8a6dee.netlify.app/
+```
+
+### Production Backend
+
+```text
+https://secure-notes-taking-backend.onrender.com/api/v1
+```
+
+### Netlify Environment Variable
+
+Configure:
+
+```text
+NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
+```
+
+After changing the environment variable in Netlify, trigger a new deployment so the updated value is included in the frontend build.
+
+---
+
+## 🔗 Project Links
+
+### Frontend
+
+**Live Application**
 
 https://deft-gumption-8a6dee.netlify.app/
 
-Production API:
-
-https://secure-notes-taking-backend.onrender.com/api/v1
-
-For the Netlify environment configuration, use:
-
-NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
-
-After changing environment variables in Netlify, trigger a new deployment so the updated value is included in the frontend build.
-
-Project URLs
-Resource	URL
-Live Frontend	https://deft-gumption-8a6dee.netlify.app/
-Live Backend API	https://secure-notes-taking-backend.onrender.com/api/v1
-Frontend GitHub	https://github.com/aviafrid781/scure_taking_note_frontend
-Backend GitHub	https://github.com/aviafrid781/secure-notes-taking-backend
-Local Frontend	http://localhost:3000
-Local Backend	http://localhost:4000
-Local API	http://localhost:4000/api/v1
-Available commands
-Script	What it does
-npm run dev	Starts the Next.js development server
-npm run build	Creates the production frontend build
-npm start	Starts the production Next.js server
-npm install	Installs project dependencies
-Backend API
-
-The frontend communicates with the Secure Notes REST API.
-
-Production
-https://secure-notes-taking-backend.onrender.com/api/v1
-Local
-http://localhost:4000/api/v1
-
-The API includes authentication, users, notes, posts, and insights functionality.
-
-Repository
-
-Frontend source code:
+**GitHub Repository**
 
 https://github.com/aviafrid781/scure_taking_note_frontend
 
-Backend source code:
+### Backend
+
+**Live API**
+
+https://secure-notes-taking-backend.onrender.com/api/v1
+
+**GitHub Repository**
 
 https://github.com/aviafrid781/secure-notes-taking-backend
-Notes
-Node.js 20+ is recommended.
-Node.js 22+ is recommended for the current deployment environment.
-Do not commit .env.local or other environment files containing secrets.
-The deployed frontend uses the Render backend through NEXT_PUBLIC_API_URL.
-For local development, make sure the backend is running before testing API-dependent features.
+
+---
+
+## 🔌 Backend Integration
+
+The frontend communicates with the Secure Notes REST API.
+
+### Production API
+
+```text
+https://secure-notes-taking-backend.onrender.com/api/v1
+```
+
+### Local API
+
+```text
+http://localhost:4000/api/v1
+```
+
+The API provides functionality for:
+
+- Authentication
+- User management
+- Notes
+- Posts
+- User posts
+- Insights
+- JWT-protected resources
+
+---
+
+## 🔑 Authentication
+
+The application uses JWT-based authentication.
+
+Protected API requests use:
+
+```http
+Authorization: Bearer <JWT_TOKEN>
+```
+
+---
+
+## 🧪 Complete Local Development Workflow
+
+### 1. Start the backend
+
+The backend should be running on:
+
+```text
+http://localhost:4000
+```
+
+Backend API base URL:
+
+```text
+http://localhost:4000/api/v1
+```
+
+### 2. Configure the frontend
+
+Create `.env.local`:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the frontend
+
+```bash
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## ☁️ Run Frontend Locally with Production Backend
+
+You can also run the frontend locally while using the deployed Render backend.
+
+Create `.env.local`:
+
+```env
+NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
+```
+
+Then:
+
+```bash
+npm install
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 📁 Project Structure
+
+```text
+scure_taking_note_frontend/
+│
+├── app/
+├── components/
+├── lib/
+├── public/
+├── .env.local
+├── .gitignore
+├── next.config.mjs
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
+```
+
+---
+
+## 🔒 Environment Variables
+
+Do not commit `.env.local` or other environment files containing sensitive configuration.
+
+Local development:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
+```
+
+Production:
+
+```env
+NEXT_PUBLIC_API_URL=https://secure-notes-taking-backend.onrender.com/api/v1
+```
+
+---
+
+## 📝 Notes
+
+- Node.js 20+ is recommended.
+- The frontend requires the backend API for authentication and data operations.
+- The production frontend is deployed on Netlify.
+- The production backend is deployed on Render.
+- The API endpoint can be switched between local and production environments using `NEXT_PUBLIC_API_URL`.
+- Do not commit `.env.local` or sensitive environment configuration.
+
+---
+
+## 👨‍💻 Repository
+
+**Frontend Source Code**
+
+https://github.com/aviafrid781/scure_taking_note_frontend
+
+**Backend Source Code**
+
+https://github.com/aviafrid781/secure-notes-taking-backend
+
+---
+
+## 📄 License
+
+This project was developed as part of a technical assignment.
